@@ -1,0 +1,30 @@
+{
+  "prize": {
+    "prizes": [
+      {
+        "id": 1,
+        "name": "هاتف سامسونج",
+        "goal": 100,
+        "points": 83,
+        "players": [
+          "Hh",
+          "Ali"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "شدات ببجي",
+        "goal": 200,
+        "points": 0,
+        "players": []
+      },
+      {
+        "id": 3,
+        "name": "بطاقة شحن 10$",
+        "goal": 50,
+        "points": 0,
+        "players": []
+      }
+    ]
+  }
+}
